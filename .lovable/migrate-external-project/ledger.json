@@ -1,0 +1,30 @@
+[
+ {
+  "capability": "code",
+  "source": "github ggracefunded/ggfunded-trading-hub",
+  "outcome": "copied as-is (same TanStack Start template)",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "schema/records/auth/storage",
+  "source": "none in source (frontend only, mock data)",
+  "outcome": "not applicable; owner forbids backend/Lovable Cloud",
+  "status": "accepted",
+  "next_action": "none"
+ },
+ {
+  "capability": "assets (logo, eagle)",
+  "source": "asset pointers from previous Lovable project",
+  "outcome": "originals not readable from this project; header shows the tab-icon eagle with a text wordmark",
+  "status": "pending",
+  "next_action": "owner uploads original logo and eagle PNGs"
+ },
+ {
+  "capability": "secrets/providers/webhooks/schedules",
+  "source": "none detected",
+  "outcome": "none",
+  "status": "accepted",
+  "next_action": "none"
+ }
+]
